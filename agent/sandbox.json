@@ -15,6 +15,7 @@
       "/private/var/folders",
       "/tmp",
       "~/.cache",
+      "~/.docker",
       "~/.gradle",
       "~/.local/share/direnv",
       "~/.local/state/mise",
@@ -59,7 +60,10 @@
     "allowUnixSockets": [
       "/nix/var/nix/daemon-socket",
       "/private/tmp/claude",
+      "/private/var/run/docker.sock",
       "/private/var/run/nix-daemon.socket",
+      "/var/run/docker.sock",
+      "~/.rd/docker.sock",
       "~/Library/Application Support/rex",
       "~/tries"
     ],

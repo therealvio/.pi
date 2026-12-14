@@ -3,11 +3,7 @@
   "enabled": true,
   "filesystem": {
     "allowGitConfig": true,
-    "allowRead": [
-      ".",
-      "~/.agents/skills",
-      "~/.pi/agent"
-    ],
+    "allowRead": [".", "~/.agents/skills", "~/.pi/agent"],
     "allowWrite": [
       ".",
       "/Users/brew/Library/Caches",
@@ -46,17 +42,12 @@
     ]
   },
   "ignoreViolations": {
-    "*": [
-      "sysctl-read kern.iossupportversion",
-      "system-info vfs.disk-space"
-    ]
+    "*": ["sysctl-read kern.iossupportversion", "system-info vfs.disk-space"]
   },
   "network": {
     "allowAllUnixSockets": false,
     "allowLocalBinding": true,
-    "allowMachLookup": [
-      "com.apple.FSEvents"
-    ],
+    "allowMachLookup": ["com.apple.FSEvents"],
     "allowUnixSockets": [
       "/nix/var/nix/daemon-socket",
       "/private/tmp/claude",
@@ -74,6 +65,7 @@
       "*.npmjs.org",
       "*.pypi.org",
       "*.schemastore.org",
+      "api.ecr.us-west-2.amazonaws.com",
       "files.pythonhosted.org",
       "ghcr.io",
       "github.com",
@@ -83,6 +75,7 @@
       "registry.npmjs.org",
       "registry.yarnpkg.com",
       "storage.googleapis.com",
+      "sts.us-west-2.amazonaws.com",
       "sum.golang.org"
     ]
   }

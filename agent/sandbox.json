@@ -19,12 +19,13 @@
       "~/.worktrees",
       "~/Library/Application Support/rtk/tee",
       "~/Library/Caches",
-      "~/go/pkg"
+      "~/go/pkg",
+      "~/.gnupg"
     ],
     "denyRead": [
       ".envrc.private",
       "~/.aws",
-      "~/.gnupg",
+      "~/.gnupg/private-keys-v1.d",
       "~/.ssh",
       "~/Library/Keychains"
     ],
@@ -56,7 +57,8 @@
       "/var/run/docker.sock",
       "~/.rd/docker.sock",
       "~/Library/Application Support/rex",
-      "~/tries"
+      "~/tries",
+      "~/.gnupg"
     ],
     "allowedDomains": [
       "*.blob.core.windows.net",
